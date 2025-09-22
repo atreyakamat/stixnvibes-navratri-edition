@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stix 'N' Vibes - Dandiya Skins for Navratri 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <h1 class="brand-logo">Stix 'N' Vibes</h1>
+                </div>
+                <ul class="nav__menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Festive Banner -->
+    <section class="festive-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>🎊 Navratri 2025 Special 🎊</h2>
+                <p>September 22 - October 2, 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">Transform Your Dandiya for Navratri 2025!</h1>
+                    <p class="hero__subtitle">Pre-order exclusive dandiya skins - Only ₹100 each</p>
+                    <button class="btn btn--primary btn--lg" onclick="scrollToProducts()">Order Now on WhatsApp</button>
+                </div>
+                <div class="hero__image">
+                    <div class="dandiya-illustration">
+                        <div class="dandiya-stick stick-1"></div>
+                        <div class="dandiya-stick stick-2"></div>
+                        <div class="festive-pattern"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Choose Your Perfect Design</h2>
+            <div class="products__grid">
+                <div class="product-card" data-product-id="1">
+                    <div class="product-card__image">
+                        <div class="design-preview design-f1-racing"></div>
+                    </div>
+                    <h3 class="product-card__title">F1 Racing Stripes</h3>
+                    <p class="product-card__description">F1 aesthetic stripes with chequered racing pattern and racing livery sticker vibes</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(1)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="2">
+                    <div class="product-card__image">
+                        <div class="design-preview design-minions"></div>
+                    </div>
+                    <h3 class="product-card__title">Minions Cute</h3>
+                    <p class="product-card__description">Minions aesthetic yellow with kawaii minion icons and cartoon yellow sticker set</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(2)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="3">
+                    <div class="product-card__image">
+                        <div class="design-preview design-anime"></div>
+                    </div>
+                    <h3 class="product-card__title">Anime & Manga</h3>
+                    <p class="product-card__description">Anime sticker aesthetic with speed lines neon and katakana typography holo</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(3)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="4">
+                    <div class="product-card__image">
+                        <div class="design-preview design-gaming-hud"></div>
+                    </div>
+                    <h3 class="product-card__title">Gaming Neon HUD</h3>
+                    <p class="product-card__description">Neon HUD lines with cyberpunk gamer sticker and arcade pixel grid elements</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(4)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="5">
+                    <div class="product-card__image">
+                        <div class="design-preview design-y2k-chrome"></div>
+                    </div>
+                    <h3 class="product-card__title">Y2K Holo Chrome</h3>
+                    <p class="product-card__description">Y2K holographic chrome with iridescent gradient sticker and chrome wordmark</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(5)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="6">
+                    <div class="product-card__image">
+                        <div class="design-preview design-coquette"></div>
+                    </div>
+                    <h3 class="product-card__title">Coquette Bows</h3>
+                    <p class="product-card__description">Coquette bow pastel with ribbon lace pearls and girly aesthetic stickers</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(6)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="7">
+                    <div class="product-card__image">
+                        <div class="design-preview design-streetwear"></div>
+                    </div>
+                    <h3 class="product-card__title">Streetwear Varsity</h3>
+                    <p class="product-card__description">Streetwear graffiti sticker with varsity numbers barcode and stencil arrows</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(7)">Pre-Order</button>
+                </div>
+
+                <div class="product-card" data-product-id="8">
+                    <div class="product-card__image">
+                        <div class="design-preview design-navratri-glam"></div>
+                    </div>
+                    <h3 class="product-card__title">Navratri Glam</h3>
+                    <p class="product-card__description">Bandhani pattern with mirror work motif and rangoli border garba design</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(8)">Pre-Order</button>
+                </div>
+
+                <div class="product-card product-card--custom" data-product-id="9">
+                    <div class="product-card__image">
+                        <div class="design-preview design-custom">
+                            <div class="custom-icon">✨</div>
+                            <p>Your Design</p>
+                        </div>
+                    </div>
+                    <h3 class="product-card__title">Custom Design</h3>
+                    <p class="product-card__description">Upload your own design or let us create one for you</p>
+                    <div class="product-card__price">₹100</div>
+                    <button class="btn btn--primary product-card__btn" onclick="openOrderModal(9)">Pre-Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navratri Colors Section -->
+    <section class="navratri-colors">
+        <div class="container">
+            <h2 class="section-title">Navratri 2025 Color Guide</h2>
+            <p class="section-subtitle">Celebrate each day with its sacred color and meaning</p>
+            <div class="colors-grid">
+                <div class="color-card" style="--color-accent: #ffffff; --text-color: #333;">
+                    <div class="color-circle" style="background: #ffffff; border: 2px solid #ddd;"></div>
+                    <h4>Day 1 - Sep 22</h4>
+                    <h3>White</h3>
+                    <p>Maa Shailputri</p>
+                    <small>Purity and peace</small>
+                </div>
+                <div class="color-card" style="--color-accent: #dc2626; --text-color: #fff;">
+                    <div class="color-circle" style="background: #dc2626;"></div>
+                    <h4>Day 2 - Sep 23</h4>
+                    <h3>Red</h3>
+                    <p>Maa Brahmacharini</p>
+                    <small>Passion and strength</small>
+                </div>
+                <div class="color-card" style="--color-accent: #1e40af; --text-color: #fff;">
+                    <div class="color-circle" style="background: #1e40af;"></div>
+                    <h4>Day 3 - Sep 24</h4>
+                    <h3>Royal Blue</h3>
+                    <p>Maa Chandraghanta</p>
+                    <small>Tranquility and depth</small>
+                </div>
+                <div class="color-card" style="--color-accent: #ca8a04; --text-color: #fff;">
+                    <div class="color-circle" style="background: #ca8a04;"></div>
+                    <h4>Day 4 - Sep 25</h4>
+                    <h3>Yellow</h3>
+                    <p>Maa Kushmanda</p>
+                    <small>Joy and optimism</small>
+                </div>
+                <div class="color-card" style="--color-accent: #16a34a; --text-color: #fff;">
+                    <div class="color-circle" style="background: #16a34a;"></div>
+                    <h4>Day 5 - Sep 26</h4>
+                    <h3>Green</h3>
+                    <p>Maa Skandamata</p>
+                    <small>Growth and harmony</small>
+                </div>
+                <div class="color-card" style="--color-accent: #6b7280; --text-color: #fff;">
+                    <div class="color-circle" style="background: #6b7280;"></div>
+                    <h4>Day 6 - Sep 27</h4>
+                    <h3>Grey</h3>
+                    <p>Maa Katyayani</p>
+                    <small>Balance and wisdom</small>
+                </div>
+                <div class="color-card" style="--color-accent: #ea580c; --text-color: #fff;">
+                    <div class="color-circle" style="background: #ea580c;"></div>
+                    <h4>Day 7 - Sep 28</h4>
+                    <h3>Orange</h3>
+                    <p>Maa Kalaratri</p>
+                    <small>Energy and enthusiasm</small>
+                </div>
+                <div class="color-card" style="--color-accent: #059669; --text-color: #fff;">
+                    <div class="color-circle" style="background: #059669;"></div>
+                    <h4>Day 8 - Sep 29</h4>
+                    <h3>Peacock Green</h3>
+                    <p>Maa Mahagauri</p>
+                    <small>Beauty and grace</small>
+                </div>
+                <div class="color-card" style="--color-accent: #ec4899; --text-color: #fff;">
+                    <div class="color-circle" style="background: #ec4899;"></div>
+                    <h4>Day 9 - Sep 30</h4>
+                    <h3>Pink</h3>
+                    <p>Maa Siddhidatri</p>
+                    <small>Love and compassion</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Dandiya Skins?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>High-Quality Vinyl</h3>
+                    <p>Premium vinyl material that ensures durability and vibrant colors</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌧️</div>
+                    <h3>Weather-Resistant</h3>
+                    <p>Special coating that protects against weather during outdoor Garba events</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Easy Application</h3>
+                    <p>Simple peel-and-stick application that removes cleanly without residue</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Perfect for Events</h3>
+                    <p>Specially designed for Garba and Dandiya dance celebrations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Vibrant Colors</h3>
+                    <p>Long-lasting, fade-resistant colors that maintain their beauty</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Custom Options</h3>
+                    <p>Upload your own design or work with us to create something unique</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Delivery -->
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing-card">
+                <h2>Pre-Order Benefits</h2>
+                <div class="pricing-details">
+                    <div class="price-item">
+                        <span class="price-value">₹100</span>
+                        <span class="price-label">per skin</span>
+                    </div>
+                    <ul class="benefits-list">
+                        <li>✅ Early bird pricing guaranteed</li>
+                        <li>✅ Priority delivery before Navratri</li>
+                        <li>✅ Free shipping across India</li>
+                        <li>✅ Payment after WhatsApp confirmation</li>
+                        <li>✅ 100% satisfaction guarantee</li>
+                    </ul>
+                    <div class="delivery-info">
+                        <strong>Delivery Timeline:</strong> Before September 28, 2025
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Stix 'N' Vibes</h3>
+                    <p>Transforming your festivities with premium custom stickers and designs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>📱 WhatsApp: +917744020601</p>
+                    <p>📧 Email: stixnvibes@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Return Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stix 'N' Vibes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Pre-Order: Design Name</h3>
+                <button class="modal-close" onclick="closeOrderModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label class="form-label" for="customerName">Your Name</label>
+                        <input type="text" id="customerName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="quantity">Quantity</label>
+                        <select id="quantity" class="form-control">
+                            <option value="1">1 piece - ₹100</option>
+                            <option value="2">2 pieces - ₹200</option>
+                            <option value="3">3 pieces - ₹300</option>
+                            <option value="4">4 pieces - ₹400</option>
+                            <option value="5">5 pieces - ₹500</option>
+                        </select>
+                    </div>
+                    <div id="customDesignUpload" class="form-group hidden">
+                        <label class="form-label">Design Preference</label>
+                        <textarea class="form-control" id="customDesignNotes" placeholder="Describe your custom design or mention if you'll share images via WhatsApp" rows="3"></textarea>
+                        <div class="file-upload-section">
+                            <label class="form-label">Upload Design Images (Optional)</label>
+                            <input type="file" id="customDesignFiles" class="form-control file-input" multiple accept="image/*,.pdf" />
+                            <div class="file-upload-help">
+                                <small>Upload your design images, logos, or references. You can also send them via WhatsApp after placing the order.</small>
+                            </div>
+                            <div id="filePreview" class="file-preview"></div>
+                        </div>
+                    </div>
+                    <div class="total-price">
+                        <strong>Total: <span id="totalPrice">₹100</span></strong>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn--secondary" onclick="closeOrderModal()">Cancel</button>
+                <button type="button" class="btn btn--primary" onclick="sendWhatsAppOrder()">Order via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
