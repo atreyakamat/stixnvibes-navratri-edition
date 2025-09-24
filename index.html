@@ -30,71 +30,12 @@
 </head>
 <body>
     <!-- Header Section -->
-    <header class="h                <div class="navratri-card" data-day="3" data-color="royal-blue">
-                    <div class="navratri-card__image">
-                        <div cl                <div class="navratri-car                <div class="navratri-card" data-day="9" data-color="purple">
-                    <div class="navratri-card__image">
-                        <div class="navratri-carousel" data-day="9">
-                            <div class="carousel-container">
-                                <img src="images/navratri/purple1.jpg" alt="Day 9 - Purple Design 1" class="navratri-image active" 
-                                     loading="lazy"
-                                     onclick="openNavratriGallery(9, 0)"
-                                     onerror="this.style.display='none';">
-                                <img src="images/navratri/purple2.jpg" alt="Day 9 - Purple Design 2" class="navratri-image" 
-                                     loading="lazy"
-                                     onclick="openNavratriGallery(9, 1)"
-                                     onerror="this.style.display='none';">
-                            </div>
-                            <div class="carousel-dots">
-                                <button class="dot active" aria-label="View design 1" onclick="showNavratriImage(9, 0)"></button>
-                                <button class="dot" aria-label="View design 2" onclick="showNavratriImage(9, 1)"></button>
-                            </div>
-                            <div class="navratri-preview navratri-purple" style="display:none;">
-                                <div class="navratri-icon">💜</div>
-                            </div>
-                        </div>
-                    </div>ay="8" data-color="peacock-green">
-                    <div class="navratri-card__image">
-                        <div class="navratri-carousel" data-day="8">
-                            <div class="carousel-container">
-                                <img src="images/navratri/peacock-green1.jpg" alt="Day 8 - Peacock Green Design 1" class="navratri-image active" 
-                                     loading="lazy"
-                                     onclick="openNavratriGallery(8, 0)"
-                                     onerror="this.style.display='none';">
-                                <img src="images/navratri/peacock-green2.jpg" alt="Day 8 - Peacock Green Design 2" class="navratri-image" 
-                                     loading="lazy"
-                                     onclick="openNavratriGallery(8, 1)"
-                                     onerror="this.style.display='none';">
-                            </div>
-                            <div class="carousel-dots">
-                                <button class="dot active" aria-label="View design 1" onclick="showNavratriImage(8, 0)"></button>
-                                <button class="dot" aria-label="View design 2" onclick="showNavratriImage(8, 1)"></button>
-                            </div>
-                            <div class="navratri-preview navratri-peacock-green" style="display:none;">
-                                <div class="navratri-icon">🦚</div>
-                            </div>
-                        </div>
-                    </div>atri-carousel" data-day="3">
-                            <div class="carousel-container">
-                                <img src="images/navratri/royal-blue1.jpg" alt="Day 3 - Royal Blue Design 1" class="navratri-image active" 
-                                     loading="lazy"
-                                     onclick="openNavratriGallery(3, 0)"
-                                     onerror="this.style.display='none';">
-                                <img src="images/navratri/royal-blue2.jpg" alt="Day 3 - Royal Blue Design 2" class="navratri-image" 
-                                     loading="lazy"
-                                     onclick="openNavratriGallery(3, 1)"
-                                     onerror="this.style.display='none';">
-                            </div>
-                            <div class="carousel-dots">
-                                <button class="dot active" aria-label="View design 1" onclick="showNavratriImage(3, 0)"></button>
-                                <button class="dot" aria-label="View design 2" onclick="showNavratriImage(3, 1)"></button>
-                            </div>
-                            <div class="navratri-preview navratri-royal-blue" style="display:none;">
-                                <div class="navratri-icon">💙</div>
-                            </div>
-                        </div>
-                    </div>       <div class="container">
-            <nav class="nav">
+    <header class="header">
+        <!-- Skip Navigation for Accessibility -->
+        <a href="#main-content" class="skip-nav">Skip to main content</a>
+        
+        <div class="container">
+            <nav class="nav" role="navigation" aria-label="Main navigation">
                 <div class="nav__brand">
                     <h1 class="brand-logo">Stix 'N' Vibes</h1>
                 </div>
@@ -119,6 +60,8 @@
         </div>
     </section>
 
+    <!-- Main Content -->
+    <main id="main-content">
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="container">
@@ -724,6 +667,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer id="contact" class="footer">

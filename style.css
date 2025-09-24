@@ -738,6 +738,26 @@ select.form-control {
 }
 
 /* END PERPLEXITY DESIGN SYSTEM */
+
+/* Skip Navigation for Accessibility */
+.skip-nav {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: var(--color-primary);
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    z-index: 2000;
+    transition: top 0.3s;
+    font-weight: var(--font-weight-medium);
+}
+
+.skip-nav:focus {
+    top: 6px;
+}
+
 /* Header Styles */
 .header {
     background: var(--color-surface);
