@@ -1,0 +1,12 @@
+Place your design images here with these filenames:
+- f1-racing.jpg (or .png)
+- minions.jpg (or .png)
+- anime.jpg (or .png)
+- gaming-hud.jpg (or .png)
+- y2k-chrome.jpg (or .png)
+- coquette.jpg (or .png)
+- streetwear.jpg (or .png)
+- navratri-glam.jpg (or .png)
+
+Each image should be approximately 300x200 pixels for best display.
+The images will automatically be used when you upload them with the correct names.
